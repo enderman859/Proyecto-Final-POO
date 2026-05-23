@@ -1,0 +1,7 @@
+Carpeta de sonidos del juego Esquiva las Aves.
+Archivos .wav requeridos:
+  - inicio.wav    : sonido al iniciar el juego
+  - juego.wav     : musica de fondo durante la partida (en bucle)
+  - colision.wav  : sonido al chocar con una paloma
+  - gameover.wav  : sonido al perder todas las vidas
+  - powerup.wav   : sonido al recoger la estrella dorada
